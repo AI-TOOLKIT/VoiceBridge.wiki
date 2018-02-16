@@ -9,7 +9,10 @@ You may join the VoiceBridge discussion group and converse with your fellow deve
 
 # Contents
 [Home](https://github.com/AI-TOOLKIT/VoiceBridge/wiki)
-Introduction & Getting Started Guide
+
+[Introduction & Getting Started Guide](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Introduction)
+
 [Mfcc Configuration Options (mfcc.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Mfcc-Config)
+
 
 *more will come soon*
