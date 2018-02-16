@@ -2,6 +2,7 @@
 ## Direct MfccOptions
 
 **num-ceps** : Number of cepstral coeffs in MFCC computation (including C0).
+
 *type: int32, default: 13, usage example: \--num-ceps=13*
 
 **use-energy** : Use energy (not C0) in MFCC computation.
