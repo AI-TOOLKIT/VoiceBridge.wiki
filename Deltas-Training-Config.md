@@ -1,4 +1,4 @@
-# Delta + delta-delta triphone system Training Configuration Options (tri1.conf)
+# Delta + delta-delta triphone model Training Configuration Options (tri1.conf)
 This configuration file is passed to the TrainDeltas() function in VoiceBridge. All possible parameters in this configuration file together with their default values are documented hereunder. In most of the cases the default values will be ok and you will not need to use and change these parameters.
 
 **scale-opts** : Scale options for gmm-align-compiled.
@@ -12,7 +12,7 @@ NOTE: The scale-opts parameter contains 3 other parameters. Take a look at the u
 
 **delta-opts** : Can be used to add extra options to add deltas.
 
-	type: string, default: ,
+	type: string, default: see below,
     usage example: --delta-opts=--delta-order=2 --delta-window=2
 
 Possible options:
@@ -27,7 +27,7 @@ NOTE: The delta-opts parameter may contain several other parameters. Take a look
 
 **context-opts** : Accumulate statistics for phonetic-context tree building options (AccTreeStats). E.g. use '\--context-width=5 \--central-position=2' for quinphone.
 
-	type: string, default: ,
+	type: string, default: see below,
     usage example: --context-opts=--context-width=5 --central-position=2
 
 Possible options:
@@ -88,7 +88,7 @@ NOTE: The stage parameter is a value <= 0. This parameter should not be used in 
 
 **cmvn-opts** : Can be used to add extra options to the application of cepstral mean and (optionally) variance normalization (cmvn).
 
-	type: string, default: , usage example: --cmvn-opts=--norm-vars=true --reverse=true
+	type: string, default: see below, usage example: --cmvn-opts=--norm-vars=true --reverse=true
 
 NOTE: The cmvn-opts parameter may contain several other parameters.
 1. Notice that there is no space between the equal signs and the properties!

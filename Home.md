@@ -18,6 +18,8 @@ You may join the VoiceBridge discussion group and converse with your fellow deve
 
 [Delta + delta-delta triphone system Training Configuration Options (tri1.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Deltas-Training-Config)
 
+[LDA+MLLT model Training Configuration Options (tri2b.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/LdaMllt-Training-Config)
+
 *to be continued*
 
 

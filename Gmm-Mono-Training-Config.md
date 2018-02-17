@@ -3,7 +3,7 @@ This configuration file is passed to the TrainGmmMono() function in VoiceBridge.
 
 **scale-opts** : Scale options for gmm-align-compiled.
 
-	type: string, default: --transition-scale=1.0 --acoustic-scale=0.1 --self-loop-scale=0.1, 
+	type: string, default: --transition-scale=1.0 --acoustic-scale=0.1 --self-loop-scale=0.1,
     usage example: --scale-opts=--transition-scale=1.0 --acoustic-scale=0.1 --self-loop-scale=0.1
 
 NOTE: The scale-opts parameter contains 3 other parameters. Take a look at the usage example and:
@@ -28,7 +28,7 @@ NOTE: The scale-opts parameter contains 3 other parameters. Take a look at the u
 
 **realign-iters** : Realign data in these iteration steps.
 
-	type: string, default: 1 2 3 4 5 6 7 8 9 10 12 14 16 18 20 23 26 29 32 35 38 
+	type: string, default: 1 2 3 4 5 6 7 8 9 10 12 14 16 18 20 23 26 29 32 35 38
     usage example: --realign-iters=1 2 3 4 5 6 7 8 9 10 12 14 16 18 20 23 26 29 32 35 38
 
 **stage** : Start from this stage. Can be used to skip some of the steps which have been done already before.
@@ -47,7 +47,7 @@ NOTE: The stage parameter is a value <= 0. This parameter should not be used in 
 
 **cmvn-opts** : Can be used to add extra options to the application of cepstral mean and (optionally) variance normalization (cmvn).
 
-	type: string, default: , usage example: --cmvn-opts=--norm-vars=true --reverse=true
+	type: string, default: see below, usage example: --cmvn-opts=--norm-vars=true --reverse=true
 
 NOTE: The cmvn-opts parameter may contain several other parameters.
 1. Notice that there is no space between the equal signs and the properties!
