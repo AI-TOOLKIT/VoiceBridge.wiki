@@ -1,4 +1,5 @@
-# MFCC Configuration Options (mfcc.conf)
+# MFCC Features Calculation Configuration Options (mfcc.conf)
+This configuration file is passed to the MakeMfcc() function in VoiceBridge. All possible parameters in this configuration file together with their default values are documented hereunder.
 ## Direct MfccOptions
 
 **num-ceps** : Number of cepstral coeffs in MFCC computation (including C0).
@@ -16,14 +17,6 @@
 **raw-energy** : If true, compute energy before preemphasis and windowing.
 
     type: bool, default: true, usage example: --raw-energy=true
-
-**cepstral-lifter** : Constant that controls scaling of MFCCs for HTK compatibility. If 0.0, no liftering is done.
-
-	type: BaseFloat, default: 22.0, usage example: --cepstral-lifter=22.0
-
-**htk-compat** : If true, put energy or C0 last and use a factor of sqrt(2) on C0 to be the same as HTK. Warning: not sufficient to get HTK compatible features (need to change other parameters).
-
-	type bool, default: false, usage example: --htk-compat=false
 
 ## MfccOptions for Frame Extraction (FrameExtractionOptions)
 
