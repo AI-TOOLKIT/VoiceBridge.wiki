@@ -1,5 +1,5 @@
 # MFCC Features Calculation Configuration Options (mfcc.conf)
-This configuration file is passed to the MakeMfcc() function in VoiceBridge. All possible parameters in this configuration file together with their default values are documented hereunder.
+This configuration file is passed to the MakeMfcc() function in VoiceBridge. All possible parameters in this configuration file together with their default values are documented hereunder. In most of the cases the default values will be ok and you will not need to use and change these parameters.
 ## Direct MfccOptions
 
 **num-ceps** : Number of cepstral coeffs in MFCC computation (including C0).

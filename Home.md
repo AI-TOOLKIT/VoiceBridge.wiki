@@ -14,5 +14,8 @@ You may join the VoiceBridge discussion group and converse with your fellow deve
 
 [Mfcc Configuration Options (mfcc.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Mfcc-Config)
 
+[Gmm Mono Training Configuration Options (train.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Gmm-Mono-Training-Config)
 
-*more will come soon*
+[Delta + delta-delta triphone system Training Configuration Options (tri1.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Deltas-Training-Config)
+
+*to be continued*
