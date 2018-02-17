@@ -1,4 +1,4 @@
-# LDA+MLLT model Training Configuration Options (tri2b.conf)
+# LDA+MLLT Model Training Configuration Options (tri2b.conf)
 This configuration file is passed to the TrainLdaMllt() function in VoiceBridge. All possible parameters in this configuration file together with their default values are documented hereunder. In most of the cases the default values will be ok and you will not need to use and change these parameters.
 
 **scale-opts** : Scale options for gmm-align-compiled.

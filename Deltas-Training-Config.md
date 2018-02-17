@@ -1,4 +1,4 @@
-# Delta + delta-delta triphone model Training Configuration Options (tri1.conf)
+# Delta + Delta-Delta Triphone Model Training Configuration Options (tri1.conf)
 This configuration file is passed to the TrainDeltas() function in VoiceBridge. All possible parameters in this configuration file together with their default values are documented hereunder. In most of the cases the default values will be ok and you will not need to use and change these parameters.
 
 **scale-opts** : Scale options for gmm-align-compiled.

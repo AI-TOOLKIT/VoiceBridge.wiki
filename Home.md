@@ -1,4 +1,4 @@
-# Welcome to the VoiceBridge Wiki
+# Welcome To The VoiceBridge Wiki
 ![VoiceBridge logo](https://1.bp.blogspot.com/-I55H8n_ja5I/Wn1x0EuTXNI/AAAAAAAAA1Y/nks4U3lkISMPyi2PuZV3PJ449YPDaTo6wCLcBGAs/s1600/logo1370X500.png)
 VoiceBridge is an open source (AI-TOOLKIT Open Source License - Apache 2.0 based, very permissive and allows commercial use) speech recognition C++ toolkit optimized for MS Windows 64-bit (can be easily modified to compile on other operating systems). VoiceBridge fills the gap for MS Windows speech recognition developers.
 
@@ -14,11 +14,11 @@ You may join the VoiceBridge discussion group and converse with your fellow deve
 
 [Mfcc Configuration Options (mfcc.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Mfcc-Config)
 
-[Gmm Mono Training Configuration Options (train.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Gmm-Mono-Training-Config)
+[Gmm Mono Model Training Configuration Options (train.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Gmm-Mono-Training-Config)
 
-[Delta + delta-delta triphone system Training Configuration Options (tri1.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Deltas-Training-Config)
+[Delta + Delta-Delta Triphone Model Training Configuration Options (tri1.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Deltas-Training-Config)
 
-[LDA+MLLT model Training Configuration Options (tri2b.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/LdaMllt-Training-Config)
+[LDA+MLLT Model Training Configuration Options (tri2b.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/LdaMllt-Training-Config)
 
 *to be continued*
 
