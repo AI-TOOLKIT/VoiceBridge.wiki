@@ -20,6 +20,10 @@ You may join the VoiceBridge discussion group and converse with your fellow deve
 
 [LDA+MLLT Model Training Configuration Options (tri2b.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/LdaMllt-Training-Config)
 
+[SAT Model Training Configuration Options (tri3b.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Sat-Training-Config)
+
+[Pitch Calculation Configuration Options (pitch.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Pitch-Config)
+
 *to be continued*
 
 
