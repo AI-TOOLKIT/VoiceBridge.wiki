@@ -19,3 +19,6 @@ You may join the VoiceBridge discussion group and converse with your fellow deve
 [Delta + delta-delta triphone system Training Configuration Options (tri1.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Deltas-Training-Config)
 
 *to be continued*
+
+
+You may also visit the VoiceBridge official website for more info: [VoiceBridge website.](https://ai-toolkit.blogspot.com/p/voicebridge.html)

@@ -111,3 +111,5 @@ The following cmvn parameters are available:
 
 > NOTE: this information is based on Kaldi (http://kaldi-asr.org).
 
+
+You may also visit the VoiceBridge official website for more info: [VoiceBridge website.](https://ai-toolkit.blogspot.com/p/voicebridge.html)
