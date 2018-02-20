@@ -14,6 +14,8 @@ You may join the VoiceBridge discussion group and converse with your fellow deve
 
 [**How To Report Bugs and Feature Requests.**](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/How-To-Report-Issues)
 
+[How-To's.](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/How-Tos) `NEW`
+
 [Mfcc Configuration Options (mfcc.conf).](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Mfcc-Config)
 
 [Gmm Mono Model Training Configuration Options (train.conf).](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Gmm-Mono-Training-Config)
