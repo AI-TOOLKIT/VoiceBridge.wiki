@@ -10,19 +10,22 @@ You may join the VoiceBridge discussion group and converse with your fellow deve
 # Contents
 [Home](https://github.com/AI-TOOLKIT/VoiceBridge/wiki)
 
-[Introduction & Getting Started Guide](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Introduction)
+[Introduction & Getting Started Guide.](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Introduction)
 
-[Mfcc Configuration Options (mfcc.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Mfcc-Config)
+[**How To Report Bugs and Feature Requests.**](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/How-To-Report-Issues)
 
-[Gmm Mono Model Training Configuration Options (train.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Gmm-Mono-Training-Config)
+[Mfcc Configuration Options (mfcc.conf).](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Mfcc-Config)
 
-[Delta + Delta-Delta Triphone Model Training Configuration Options (tri1.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Deltas-Training-Config)
+[Gmm Mono Model Training Configuration Options (train.conf).](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Gmm-Mono-Training-Config)
 
-[LDA+MLLT Model Training Configuration Options (tri2b.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/LdaMllt-Training-Config)
+[Delta + Delta-Delta Triphone Model Training Configuration Options (tri1.conf).](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Deltas-Training-Config)
 
-[SAT Model Training Configuration Options (tri3b.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Sat-Training-Config)
+[LDA+MLLT Model Training Configuration Options (tri2b.conf).](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/LdaMllt-Training-Config)
 
-[Pitch Calculation Configuration Options (pitch.conf)](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Pitch-Config)
+[SAT Model Training Configuration Options (tri3b.conf).](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Sat-Training-Config)
+
+[Pitch Calculation Configuration Options (pitch.conf).](https://github.com/AI-TOOLKIT/VoiceBridge/wiki/Pitch-Config)
+
 
 *to be continued*
 
