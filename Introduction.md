@@ -6,87 +6,106 @@ VoiceBridge is an open source (AI-TOOLKIT Open Source License - Apache 2.0 based
 **Discussion Group**
 You may join the VoiceBridge discussion group and converse with your fellow developers and researchers here: [VoiceBridge Discussion Group](https://groups.google.com/d/forum/voicebridge).
 
-VoiceBridge can be considered to be the MS Windows counterpart of KALDI (speech recognition software for Unix like operating systems) with the following differences and extensions:
+VoiceBridge can be considered to be the MS Windows counterpart of KALDI (speech recognition software for Unix like operating systems).
 
-1.	VoiceBridge is C++ only code without any scripts. Kaldi depends heavily on several scripting languages (Bash, Perl, and Python).
+The following are the most important properties of VoiceBridge:
 
-2.	**The aim of VoiceBridge is to make writing high quality professional and fast speech recognition software very easy**. VoiceBridge does not include all of the available models in Kaldi but a selection of models which provide very good accuracy and are fast. Kaldi is a research system and will always have more models available. VoiceBridge may add new models in the future if they provide significant accuracy and/or speed improvement.
-	The following models are currently available in VoiceBridge:
-    - Monophone,
-    - Delta + delta-delta triphone,
-    - LDA+MLLT,
-    - LDA+MLLT+SAT,
-    - DELTA+SAT (delta + delta-delta + SAT).
+VoiceBridge is C++ only code without any scripts. Please note that Kaldi depends heavily on several scripting languages (Bash, Perl, and Python).
 
-	**Currently the DELTA+SAT is the best performing model with the highest accuracy and speed (1/5th of the training time compared to LDA+MLLT+SAT). Due to the automatic tuning of some input (e.g. pronunciation) VoiceBridge achieves the same accuracy in case of the clean LibriSpeech data as the DNN model in Kaldi!**
+**The aim of VoiceBridge is to make writing high quality professional and fast speech recognition software very easy**. VoiceBridge does not include all of the available models in Kaldi but a selection of models which provide very good accuracy and are fast. Kaldi is a research system and will always have more models available. VoiceBridge may add new models in the future if they provide significant accuracy and/or speed improvement.
 
-3.	VoiceBridge includes the following **extra modules** not included in Kaldi:
-    - Automatic language model generation.
-    - Automatic pronunciation lexicon generation.
+The following speech recognition models are currently available in VoiceBridge:
+*   Mono-phone,
+*   Tri-phone,
 
-	Thanks to these modules VoiceBridge only requires a limited number of input:
-    - Wav files.
-    - Text transcription files for each wav file.
-    - Reference language dictionary (available in the VoiceBridge distribution).
+and in combination with the following feature extraction schemes:
+*   MFCC,
+*   MFCC + delta + delta-delta,
+*   MFCC + delta + delta-delta + Pitch,
 
-	Your speech recognition job has just become much easier!
+and in combination with the following feature transformation schemes:
+*   SAT,
+*   LDA+MLLT,
+*   LDA+MLLT+SAT.
 
-4.	VoiceBridge is **hardware accelerated** in two ways:
-    - Automatic parallel processing by automatic CPU/core detection and work distribution. More processors/processor cores mean faster processing!
-    - VoiceBridge makes use of the Intel Math Kernel Library (MKL) which further accelerates processing by making use of special processor instruction sets.
+Currently the MFCC + delta + delta-delta + SAT is the best performing model with the highest accuracy and speed (1/5th of the training time compared to LDA+MLLT+SAT). Due to the automatic tuning of some input (e.g. pronunciation) VoiceBridge achieves the same accuracy in case of the clean LibriSpeech data as the DNN (deep neural network) model in Kaldi but it is much faster!
 
-	Note: VoiceBridge currently does not support grid computing and CUDA and there are also no plans to add these in the near future.
+VoiceBridge includes the following **extra modules**:
+- Automatic language model generation.
+- Automatic pronunciation lexicon generation.
+- Semi-automatic speaker group separation.
 
-5.	The VoiceBridge C++ code is organized in **1 DLL library**. This is a huge difference between Kaldi and VoiceBridge because Kaldi includes hundreds of exe and script files. For this reason it is very easy to distribute your software built upon VoiceBridge. VoiceBridge is aimed to be fast, high accuracy and easy to use professional production ready system.
+Thanks to these modules VoiceBridge only requires a limited number of input:
+- Wav files.
+- Text transcription files for each wav file.
+- Reference language dictionary (available in the VoiceBridge distribution).
 
-6.	VoiceBridge includes two complete **examples** which demonstrate how to use the library. Both examples are also available in Kaldi. This makes the learning of VoiceBridge for Kaldi users much easier.
+Your speech recognition job has just become much easier!
 
-    - One of the examples is the Yes-No example. This is a very simple speech recognition example in which we train a model to recognize people saying ‘yes’ or ‘no’. The WER (word error rate) of this example in VoiceBridge is 2% (98% accuracy) and the training + testing takes about 8 seconds (with 4 processor cores).
+VoiceBridge is **hardware accelerated** in two ways:
+- Automatic parallel processing by automatic CPU/core detection and work distribution. More processors/processor cores mean faster processing!
+- VoiceBridge makes use of the Intel Math Kernel Library (MKL) which further accelerates processing by making use of special processor instruction sets.
 
-    - The second example is the so called LibriSpeech example, a real world speech recognition application in which several hours of English speech learning and recognition are included. The WER (word error rate) of this example in VoiceBridge is 5.92% (94% accuracy) and the training + testing takes about 25 minutes (with 4 processor cores).
+> **Note**: VoiceBridge currently does not support grid computing and CUDA and there are also no plans to add these in the near future because of the high performance of the software without these extra hardware accelerations.
 
-	Both examples are ready to use code templates for your speech recognition projects! More examples may be added later.
+The VoiceBridge C++ code is organized in **1 DLL library**. This is a huge difference between Kaldi and VoiceBridge because Kaldi includes hundreds of exe and script files. For this reason it is very easy to distribute your software built upon VoiceBridge. VoiceBridge is aimed to be fast, high accuracy and easy to use professional production ready system.
 
-7.	Everything is included in the VoiceBridge distribution except the Intel MKL library which can be downloaded for free from this website: Intel MKL: https://software.intel.com/en-us/mkl.
+VoiceBridge includes two complete **examples** which demonstrate how to use the library. Both examples are also available in Kaldi. This makes the learning of VoiceBridge for Kaldi users much easier.
 
-8.	**Compilation**: VoiceBridge compilation can be done with the included MS Visual Studio 2017 projects. As you probably know MS VS 2017 is free software. VoiceBridge only supports 64-bit compilation because 64-bit systems are faster and can use more memory.
+- One of the examples is the Yes-No example. This is a very simple speech recognition example in which we train a model to recognize people saying ‘yes’ or ‘no’. The WER word error rate) of this example in VoiceBridge is 2% (98% accuracy) and the training + testing takes about 8 seconds (with 4 processor cores).
 
-    Please follow these steps for the compilation:
-	- **a.** Download and install the Intel MKL library. Note the location of the library. For example:
+- The second example is the so called LibriSpeech example, a real world speech recognition application in which several hours of English speech learning and recognition are included. The WER (word error rate) of this example in VoiceBridge is 5.92% (94% accuracy) and the training + testing takes about 25 minutes (with 4 processor cores).
+
+Both examples are ready to use code templates for your speech recognition projects! More examples may be added later.
+
+Everything is included in the VoiceBridge distribution except the Intel MKL library which can be downloaded for free from this website: Intel MKL: https://software.intel.com/en-us/mkl.
+
+**Compilation**: VoiceBridge compilation can be done with the included MS Visual Studio 2017 projects. As you probably know MS VS 2017 is free software. VoiceBridge only supports 64-bit compilation because 64-bit systems are faster and can use more memory.
+
+Please follow these steps for the compilation:
+
+1. Download and install the Intel MKL library. Note the location of the library. For example:
 
 			C:\IntelSWTools\compilers_and_libraries_2018\windows\mkl
 
-	- **b.** Adjust the MKL library location in the ‘SettingsVoiceBridge.props’ file in the root directory of VoiceBridge. Do not modify anything else because VoiceBridge is setup with relative paths and therefore you do not need to adjust any more settings.
-	- **c.** Compile the openfst project located in ‘VoiceBridge\openfst-win-1.6’. It is best to compile both Debug and Release versions.
-	**Important**: Whole program optimization must be OFF for the library!
+1. Adjust the MKL library location in the ‘SettingsVoiceBridge.props’ file in the root directory of VoiceBridge. Do not modify anything else because VoiceBridge is setup with relative paths and therefore you do not need to adjust any more settings.
 
-	- **d.** Compile the Kaldi project located in ‘D:\_WORK1\VoiceBridge\kaldi-master’. It is best to compile both Debug and Release versions.
-	**Important**: Whole program optimization must be OFF for the library!
- 
-	- **e.** Compile the VoiceBridge DLL located in ‘VoiceBridge\VoiceBridge\VoiceBridge’.
-	**Important**: Whole program optimization must be OFF! This option could result in 2-3% speed improvement but the DLL should then be cut in peaces because VS can not handle the optimization of so much code.
+1. Compile the openfst project located in ‘VoiceBridge\openfst-win-1.6’. It is best to compile both Debug and Release versions.
+	> **Important**: Whole program optimization must be OFF for the library!
 
-		Note: Please note that there is a shortcut to all of the above mentioned VS2017 projects in the root directory of the distribution.
- 
-	- **f.** In the TestDll example you can select which example you want to run. Choose between ‘TestYesNo();’ or ‘TestLibriSpeech();’ or run both after each other.
-	**Important**: You must make sure that the path to the example projects is correct in both example cpp files (YesNo.cpp, LibriSpeech.cpp). E.g. for the Yes-No example the path is set with the following command:
+1. Compile the Kaldi project located in ‘D:\_WORK1\VoiceBridge\kaldi-master’. It is best to compile both Debug and Release versions.
+
+	> **Important**: Whole program optimization must be OFF for the library!
+
+1. Compile the VoiceBridge DLL located in ‘VoiceBridge\VoiceBridge\VoiceBridge’.
+
+	> **Important**: Whole program optimization must be OFF! This option could result in 2-3% speed improvement but the DLL should then be cut in peaces because VS can not handle the optimization of so much code.
+
+	> **Note**: Please note that there is a shortcut to all of the above mentioned VS2017 projects in the root directory of the distribution.
+
+1. In the TestDll example you can select which example you want to run. Choose between ‘TestYesNo();’ or ‘TestLibriSpeech();’ or run both after each other.
+
+	> **Important**: You must make sure that the path to the example projects is correct in both example cpp files (YesNo.cpp, LibriSpeech.cpp). E.g. for the Yes-No example the path is set with the following command:
 
 			fs::path project(exepath.branch_path() / "../../../../../VoiceBridgeProjects/YesNo");
 
-		Do this after downloading the example projects from the Github repository: ‘[VoiceBridgeProjects](https://github.com/AI-TOOLKIT/VoiceBridgeProjects)’ (https://github.com/AI-TOOLKIT/VoiceBridgeProjects the data is ~600 MB).
-If you put the example projects into a directory called VoiceBridgeProjects at the same level as the VoiceBridge directory (e.g.: C:\VoiceBridge and C:\ VoiceBridgeProjects) then you do not need to change anything. In this case the input directory for the Yes-No project would be located in: ‘C:\VoiceBridgeProjects\YesNo\input’.
+	Do this after downloading the example projects from the Github repository: ‘[VoiceBridgeProjects](https://github.com/AI-TOOLKIT/VoiceBridgeProjects)’ (https://github.com/AI-TOOLKIT/VoiceBridgeProjects the data is ~600 MB).
 
-	- **g.** Compile the test project located in ‘VoiceBridge\VoiceBridge\TestDll’.
+	If you put the example projects into a directory called VoiceBridgeProjects at the same level as the VoiceBridge directory (e.g.: C:\VoiceBridge and C:\ VoiceBridgeProjects) then you do not need to change anything. In this case the input directory for the Yes-No project would be located in:
 
-	- **h.** Run the example.
+			‘C:\VoiceBridgeProjects\YesNo\input’.
 
-		**Important: You must copy the dll's from the Redistributables directory into the Release and/or Debug folder!**
+1. Compile the test project located in ‘VoiceBridge\VoiceBridge\TestDll’.
 
-9.	**Redistribution**: The directory ‘VoiceBridge\Redistributables’ contains all the necessary dll’s which need to be redistributed with any software built with the use of VoiceBridge. Most of them are for the Intel MKL library and one is for OpenMP support. You may of course need to distribute some more dll's required by your compiler (MS VS2017) for example for the C++ runtime.
+1. 	Run the example.
 
-	Note: Please note that the MKL dll’s are from the w_mkl_2018.1.156 distribution. You may need to replace these if you download a more recent version later!
+		> **Important**: You must copy the dll's from the Redistributables directory into the Release and/or Debug folder!
 
-10.	**Documentation**: In speech recognition technical matters please refer to the in the VoiceBridge distribution included e-books in PDF format and to the Kaldi documentation here: Kaldi Documentation: http://kaldi-asr.org/doc/about.html. For all other subjects concerning the VoiceBridge library and options please consult this website and the heavily documented source code.
+**Redistribution**: The directory ‘VoiceBridge\Redistributables’ contains all the necessary dll’s which need to be redistributed with any software built with the use of VoiceBridge. Most of them are for the Intel MKL library and one is for OpenMP support. You may of course need to distribute some more dll's required by your compiler (MS VS2017) for example for the C++ runtime.
+
+> **Note**: Please note that the MKL dll’s are from the w_mkl_2018.1.156 distribution. You may need to replace these if you download a more recent version later!
+
+**Documentation**: In speech recognition technical matters please refer to the in the VoiceBridge distribution included e-books in PDF format and to the Kaldi documentation here: Kaldi Documentation: http://kaldi-asr.org/doc/about.html. For all other subjects concerning the VoiceBridge library and options please consult this website and the heavily documented source code.
 
 ## Attribution
 
