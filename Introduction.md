@@ -15,8 +15,8 @@ VoiceBridge is C++ only code without any scripts. Please note that Kaldi depends
 **The aim of VoiceBridge is to make writing high quality professional and fast speech recognition software very easy**. VoiceBridge does not include all of the available models in Kaldi but a selection of models which provide very good accuracy and are fast. Kaldi is a research system and will always have more models available. VoiceBridge may add new models in the future if they provide significant accuracy and/or speed improvement.
 
 The following speech recognition models are currently available in VoiceBridge:
-*   Mono-phone,
-*   Tri-phone,
+*   GMM Mono-phone,
+*   GMM Tri-phone,
 
 and in combination with the following feature extraction schemes:
 *   MFCC,
